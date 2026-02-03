@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đèn kéo quân</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background-color: rgb(209, 101, 58);
+        }
+
+        .lantern-wrapper {
+            perspective: 1000px;
+            display: flex;
+            justify-content: center;
+            margin-top: 80px;
+        }
+
+        .lantern {
+            width: 300px;
+            height: 300px;
+            position: relative;
+            transform-style: preserve-3d;
+        }
+
+        .lantern img {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            left: 50%;
+            top: 50%;
+            transform-style: preserve-3d;
+            transform-origin: center;
+            cursor: pointer;
+        }
+
+        section h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #721818;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+    </nav>
+
+    <section style="text-align:center; ">
+        <h2>Đèn Kéo Quân</h2>
+        <p>Hover vào hình để dừng quay</p>
+    </section>
+
+    <div class="lantern-wrapper">
+        <div class="lantern" id="lantern">
+            <img src="./images/den_1.jpg">
+            <img src="./images/den_2.jpg">
+            <img src="./images/den_3.jpg">
+            <img src="./images/den_4.jpg">
+            <img src="./images/den_5.jpg">
+            <img src="./images/den_6.jpg">
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
